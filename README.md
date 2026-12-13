@@ -252,16 +252,14 @@ http://localhost:5173
 ```
 
 ---
-
-## 👨‍💼 Admin Setup
-
-For local development, run the admin creation script:
-
 ## 👨‍💼 Local Demo Admin
 
 Email: admin@servicehub.com
 Password: Admin@123
 
+## 👨‍💼 Admin Setup
+
+For local development, run the admin creation script:
 ```bash
 cd server
 node src/utils/createAdmin.js
