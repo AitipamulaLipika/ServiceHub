@@ -16,6 +16,7 @@ const allowedOrigins = [
     "http://localhost:5173",
     "http://localhost:5174",
     "https://service-hub-tan.vercel.app",
+   "https://service-hub-lake.vercel.app",
     process.env.FRONTEND_URL
 ];
 
